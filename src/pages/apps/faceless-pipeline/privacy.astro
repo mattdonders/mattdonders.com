@@ -4,15 +4,17 @@ import DocLayout from '../../../layouts/DocLayout.astro';
 
 <DocLayout
   title="Privacy Policy · Faceless Pipeline"
-  description="Privacy Policy for Faceless Pipeline, a private YouTube upload automation tool."
+  description="Privacy Policy for Faceless Pipeline, a private video publishing automation tool for the owner's own YouTube channels, Facebook Pages and Instagram accounts."
   eyebrow="Faceless Pipeline"
   heading="Privacy Policy"
-  meta="Last updated: March 12, 2026"
+  meta="Last updated: December 17, 2026"
   back={{ href: '/apps/faceless-pipeline', label: 'Faceless Pipeline' }}
 >
   <div class="callout">
     <strong>Summary:</strong> Faceless Pipeline does not collect any personal data from users.
-    It uses Google OAuth solely to upload videos to the owner's own YouTube channels.
+    It uses Google OAuth to upload videos to the owner's own YouTube channels, and Meta's Graph API
+    (Map Stories Publisher app) to publish to and read statistics for the owner's own Facebook Pages
+    and Instagram accounts.
   </div>
 
   <h2>Overview</h2>
@@ -31,6 +33,23 @@ import DocLayout from '../../../layouts/DocLayout.astro';
   </p>
   <p>No user-facing data is collected, stored, or processed.</p>
 
+  <h2>Facebook and Instagram (Meta)</h2>
+  <p>
+    The Map Stories Publisher Meta app is used only by its owner to publish videos, images and comments
+    to Facebook Pages and Instagram professional accounts that the owner manages, and to read those
+    accounts' own post statistics and comments. No one else logs in to the app, and it does not
+    request access to anyone else's account.
+  </p>
+  <p>
+    Reading comments on the owner's own posts returns the comment text and counts. They are used only
+    to produce a private summary for the owner. They are not sold or shared, and they are not used for
+    advertising or profiling. Meta access tokens are stored on the same private server described below.
+  </p>
+  <p>
+    <strong>Data deletion:</strong> to ask for any data relating to you to be deleted, email the address
+    below. It is removed within 30 days.
+  </p>
+
   <h2>How OAuth Tokens Are Used</h2>
   <p>
     Google OAuth access and refresh tokens are stored locally on a private, self-hosted server
@@ -42,7 +61,7 @@ import DocLayout from '../../../layouts/DocLayout.astro';
   <h2>Data Sharing</h2>
   <p>
     No data of any kind is shared with third parties. The application communicates only with
-    Google's YouTube Data API on behalf of the owner's own Google account.
+    Google's YouTube Data API and Meta's Graph API on behalf of the owner's own accounts.
   </p>
 
   <h2>Data Retention</h2>
